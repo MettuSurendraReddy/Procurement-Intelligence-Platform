@@ -1,0 +1,9 @@
+{
+  "request_id": "demo-glove-request",
+  "required_gloves": 10000,
+  "required_sizes": ["M", "L"],
+  "required_quantities_by_size": {"M": 4000, "L": 6000},
+  "material": "nitrile",
+  "required_standards": ["EN 455-1", "EN 455-2"],
+  "max_aql": 1.5
+}

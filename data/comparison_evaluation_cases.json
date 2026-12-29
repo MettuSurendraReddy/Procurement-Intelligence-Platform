@@ -1,0 +1,228 @@
+{
+  "synthetic": true,
+  "cases": [
+    {
+      "case_id": "baseline-shortlist-and-ranking",
+      "expected_decisions": {
+        "demo-offer-a": "eligible",
+        "demo-offer-b": "needs_information",
+        "demo-offer-c": "ineligible",
+        "demo-offer-d": "eligible"
+      },
+      "expected_eligible_ranked_offer_ids": ["demo-offer-d", "demo-offer-a"]
+    },
+    {
+      "case_id": "missing-sizes-are-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "sizes"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Sizes": "unknown"}
+    },
+    {
+      "case_id": "missing-material-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "material"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Material": "unknown"}
+    },
+    {
+      "case_id": "missing-latex-status-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "latex_free"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Latex-free": "unknown"}
+    },
+    {
+      "case_id": "missing-powder-status-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "powder_free"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Powder-free": "unknown"}
+    },
+    {
+      "case_id": "missing-medical-grade-status-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "medical_grade"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Medical grade": "unknown"}
+    },
+    {
+      "case_id": "missing-standards-are-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "standards"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Standards": "unknown"}
+    },
+    {
+      "case_id": "missing-aql-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "aql"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"AQL quality limit": "unknown"}
+    },
+    {
+      "case_id": "missing-pack-size-blocks-price-and-quantity-checks",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "gloves_per_pack"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {
+        "Comparable price": "unknown",
+        "Minimum order": "unknown",
+        "Quantity available": "unknown"
+      }
+    },
+    {
+      "case_id": "missing-pack-price-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "price_per_pack_eur"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Comparable price": "unknown"}
+    },
+    {
+      "case_id": "missing-minimum-order-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "minimum_order_packs"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Minimum order": "unknown"}
+    },
+    {
+      "case_id": "missing-availability-is-unknown",
+      "offer_id": "demo-offer-a",
+      "mutation": {"remove_claim": "available_packs"},
+      "expected_decisions": {"demo-offer-a": "needs_information"},
+      "expected_criteria": {"Quantity available": "unknown"}
+    },
+    {
+      "case_id": "wrong-size-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "sizes": {"value": ["M"], "evidence": "synthetic:evaluation#sizes"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Sizes": "failed"}
+    },
+    {
+      "case_id": "wrong-material-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "material": {"value": "latex", "evidence": "synthetic:evaluation#material"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Material": "failed"}
+    },
+    {
+      "case_id": "latex-containing-offer-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "latex_free": {"value": false, "evidence": "synthetic:evaluation#latex-free"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Latex-free": "failed"}
+    },
+    {
+      "case_id": "powdered-offer-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "powder_free": {"value": false, "evidence": "synthetic:evaluation#powder-free"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Powder-free": "failed"}
+    },
+    {
+      "case_id": "non-medical-grade-offer-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "medical_grade": {"value": false, "evidence": "synthetic:evaluation#medical-grade"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Medical grade": "failed"}
+    },
+    {
+      "case_id": "missing-required-standard-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "standards": {"value": ["EN 455-1"], "evidence": "synthetic:evaluation#standards"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Standards": "failed"}
+    },
+    {
+      "case_id": "aql-above-limit-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "aql": {"value": 1.6, "evidence": "synthetic:evaluation#aql"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"AQL quality limit": "failed"}
+    },
+    {
+      "case_id": "minimum-order-above-needed-quantity-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "minimum_order_packs": {"value": 501, "evidence": "synthetic:evaluation#minimum-order"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Minimum order": "failed"}
+    },
+    {
+      "case_id": "insufficient-stock-is-ineligible",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "available_packs": {"value": 499, "evidence": "synthetic:evaluation#availability"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "ineligible"},
+      "expected_criteria": {"Quantity available": "failed"}
+    },
+    {
+      "case_id": "exact-aql-boundary-is-accepted",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "aql": {"value": 1.5, "evidence": "synthetic:evaluation#aql"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "eligible"},
+      "expected_criteria": {"AQL quality limit": "met"}
+    },
+    {
+      "case_id": "exact-minimum-order-boundary-is-accepted",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "minimum_order_packs": {"value": 500, "evidence": "synthetic:evaluation#minimum-order"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "eligible"},
+      "expected_criteria": {"Minimum order": "met"}
+    },
+    {
+      "case_id": "exact-availability-boundary-is-accepted",
+      "offer_id": "demo-offer-a",
+      "mutation": {
+        "set_claim": {
+          "available_packs": {"value": 500, "evidence": "synthetic:evaluation#availability"}
+        }
+      },
+      "expected_decisions": {"demo-offer-a": "eligible"},
+      "expected_criteria": {"Quantity available": "met"}
+    }
+  ]
+}

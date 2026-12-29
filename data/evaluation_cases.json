@@ -1,0 +1,46 @@
+{
+  "dataset_id": "synthetic-eval-v1",
+  "synthetic": true,
+  "disclaimer": "Requests and expected outcomes are invented and only exercise matching behavior.",
+  "cases": [
+    {
+      "case_id": "nitrile-medium-within-budget",
+      "request": {
+        "request_id": "request-001",
+        "category": "examination_gloves",
+        "material": "nitrile",
+        "size": "M",
+        "powder_free": true,
+        "sterile": false,
+        "max_unit_price_eur": 12.0
+      },
+      "expected_offer_ids": ["offer-001", "offer-002"]
+    },
+    {
+      "case_id": "latex-medium-within-budget",
+      "request": {
+        "request_id": "request-002",
+        "category": "examination_gloves",
+        "material": "latex",
+        "size": "M",
+        "powder_free": true,
+        "sterile": false,
+        "max_unit_price_eur": 10.0
+      },
+      "expected_offer_ids": ["offer-003"]
+    },
+    {
+      "case_id": "sterile-item-not-in-catalog",
+      "request": {
+        "request_id": "request-003",
+        "category": "examination_gloves",
+        "material": "nitrile",
+        "size": "M",
+        "powder_free": true,
+        "sterile": true,
+        "max_unit_price_eur": 20.0
+      },
+      "expected_offer_ids": []
+    }
+  ]
+}

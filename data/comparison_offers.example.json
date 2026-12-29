@@ -1,0 +1,82 @@
+{
+  "dataset_id": "synthetic-interview-inspired-glove-offers-v1",
+  "synthetic": true,
+  "disclaimer": "All suppliers, product claims, prices, quantities, lead times, and evidence references are invented for testing. They are not real offers or purchasing advice.",
+  "offers": [
+    {
+      "offer_id": "demo-offer-a",
+      "supplier": "Synthetic Supplier A",
+      "product_name": "Demo nitrile exam glove, M/L, 100 per pack",
+      "claims": {
+        "sizes": {"value": ["M", "L"], "evidence": "synthetic:offer-a-sheet#sizes"},
+        "material": {"value": "nitrile", "evidence": "synthetic:offer-a-sheet#material"},
+        "latex_free": {"value": true, "evidence": "synthetic:offer-a-sheet#latex-free"},
+        "powder_free": {"value": true, "evidence": "synthetic:offer-a-sheet#powder-free"},
+        "medical_grade": {"value": true, "evidence": "synthetic:offer-a-sheet#medical-grade"},
+        "standards": {"value": ["EN 455-1", "EN 455-2", "EN 455-3"], "evidence": "synthetic:offer-a-sheet#standards"},
+        "aql": {"value": 1.5, "evidence": "synthetic:offer-a-sheet#aql"},
+        "gloves_per_pack": {"value": 100, "evidence": "synthetic:offer-a-sheet#pack-quantity"},
+        "price_per_pack_eur": {"value": 5.2, "evidence": "synthetic:offer-a-price#pack-price"},
+        "minimum_order_packs": {"value": 100, "evidence": "synthetic:offer-a-terms#minimum-order"},
+        "available_packs": {"value": 800, "evidence": "synthetic:offer-a-stock#availability"},
+        "lead_time_days": {"value": 5, "evidence": "synthetic:offer-a-stock#lead-time"}
+      }
+    },
+    {
+      "offer_id": "demo-offer-b",
+      "supplier": "Synthetic Supplier B",
+      "product_name": "Demo nitrile exam glove, M/L, 100 per pack",
+      "claims": {
+        "sizes": {"value": ["M", "L"], "evidence": "synthetic:offer-b-sheet#sizes"},
+        "material": {"value": "nitrile", "evidence": "synthetic:offer-b-sheet#material"},
+        "latex_free": {"value": true, "evidence": "synthetic:offer-b-sheet#latex-free"},
+        "powder_free": {"value": true, "evidence": "synthetic:offer-b-sheet#powder-free"},
+        "medical_grade": {"value": true, "evidence": "synthetic:offer-b-sheet#medical-grade"},
+        "aql": {"value": 1.0, "evidence": "synthetic:offer-b-sheet#aql"},
+        "gloves_per_pack": {"value": 100, "evidence": "synthetic:offer-b-sheet#pack-quantity"},
+        "price_per_pack_eur": {"value": 4.5, "evidence": "synthetic:offer-b-price#pack-price"},
+        "minimum_order_packs": {"value": 1, "evidence": "synthetic:offer-b-terms#minimum-order"},
+        "available_packs": {"value": 700, "evidence": "synthetic:offer-b-stock#availability"},
+        "lead_time_days": {"value": 7, "evidence": "synthetic:offer-b-stock#lead-time"}
+      }
+    },
+    {
+      "offer_id": "demo-offer-c",
+      "supplier": "Synthetic Supplier C",
+      "product_name": "Demo nitrile exam glove, M/L, 100 per pack",
+      "claims": {
+        "sizes": {"value": ["M", "L"], "evidence": "synthetic:offer-c-sheet#sizes"},
+        "material": {"value": "nitrile", "evidence": "synthetic:offer-c-sheet#material"},
+        "latex_free": {"value": false, "evidence": "synthetic:offer-c-sheet#latex-free"},
+        "powder_free": {"value": true, "evidence": "synthetic:offer-c-sheet#powder-free"},
+        "medical_grade": {"value": true, "evidence": "synthetic:offer-c-sheet#medical-grade"},
+        "standards": {"value": ["EN 455-1", "EN 455-2"], "evidence": "synthetic:offer-c-sheet#standards"},
+        "aql": {"value": 2.5, "evidence": "synthetic:offer-c-sheet#aql"},
+        "gloves_per_pack": {"value": 100, "evidence": "synthetic:offer-c-sheet#pack-quantity"},
+        "price_per_pack_eur": {"value": 3.9, "evidence": "synthetic:offer-c-price#pack-price"},
+        "minimum_order_packs": {"value": 1, "evidence": "synthetic:offer-c-terms#minimum-order"},
+        "available_packs": {"value": 1000, "evidence": "synthetic:offer-c-stock#availability"},
+        "lead_time_days": {"value": 3, "evidence": "synthetic:offer-c-stock#lead-time"}
+      }
+    },
+    {
+      "offer_id": "demo-offer-d",
+      "supplier": "Synthetic Supplier D",
+      "product_name": "Demo nitrile exam glove, M/L, 200 per pack",
+      "claims": {
+        "sizes": {"value": ["M", "L"], "evidence": "synthetic:offer-d-sheet#sizes"},
+        "material": {"value": "nitrile", "evidence": "synthetic:offer-d-sheet#material"},
+        "latex_free": {"value": true, "evidence": "synthetic:offer-d-sheet#latex-free"},
+        "powder_free": {"value": true, "evidence": "synthetic:offer-d-sheet#powder-free"},
+        "medical_grade": {"value": true, "evidence": "synthetic:offer-d-sheet#medical-grade"},
+        "standards": {"value": ["EN 455-1", "EN 455-2", "EN 455-3"], "evidence": "synthetic:offer-d-sheet#standards"},
+        "aql": {"value": 1.0, "evidence": "synthetic:offer-d-sheet#aql"},
+        "gloves_per_pack": {"value": 200, "evidence": "synthetic:offer-d-sheet#pack-quantity"},
+        "price_per_pack_eur": {"value": 9.4, "evidence": "synthetic:offer-d-price#pack-price"},
+        "minimum_order_packs": {"value": 100, "evidence": "synthetic:offer-d-terms#minimum-order"},
+        "available_packs": {"value": 300, "evidence": "synthetic:offer-d-stock#availability"},
+        "lead_time_days": {"value": 3, "evidence": "synthetic:offer-d-stock#lead-time"}
+      }
+    }
+  ]
+}

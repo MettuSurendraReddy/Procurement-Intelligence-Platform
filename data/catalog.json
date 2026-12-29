@@ -1,0 +1,88 @@
+{
+  "dataset_id": "synthetic-demo-catalog-v1",
+  "source_id": "synthetic-demo-catalog",
+  "source_version": "1",
+  "synthetic": true,
+  "snapshot_complete": true,
+  "disclaimer": "All products, suppliers, prices, and specifications below are invented for software testing. They are not real procurement data.",
+  "offers": [
+    {
+      "offer_id": "offer-001",
+      "supplier": "Synthetic Supplier A",
+      "product_name": "Demo nitrile examination glove, medium",
+      "category": "examination_gloves",
+      "material": "nitrile",
+      "size": "M",
+      "powder_free": true,
+      "sterile": false,
+      "unit_price_eur": 8.5,
+      "lead_time_days": 3,
+      "source": "synthetic:catalog-v1#offer-001"
+    },
+    {
+      "offer_id": "offer-002",
+      "supplier": "Synthetic Supplier B",
+      "product_name": "Demo nitrile examination glove, medium",
+      "category": "examination_gloves",
+      "material": "nitrile",
+      "size": "M",
+      "powder_free": true,
+      "sterile": false,
+      "unit_price_eur": 9.1,
+      "lead_time_days": 2,
+      "source": "synthetic:catalog-v1#offer-002"
+    },
+    {
+      "offer_id": "offer-003",
+      "supplier": "Synthetic Supplier C",
+      "product_name": "Demo latex examination glove, medium",
+      "category": "examination_gloves",
+      "material": "latex",
+      "size": "M",
+      "powder_free": true,
+      "sterile": false,
+      "unit_price_eur": 7.2,
+      "lead_time_days": 4,
+      "source": "synthetic:catalog-v1#offer-003"
+    },
+    {
+      "offer_id": "offer-004",
+      "supplier": "Synthetic Supplier D",
+      "product_name": "Demo nitrile examination glove, large",
+      "category": "examination_gloves",
+      "material": "nitrile",
+      "size": "L",
+      "powder_free": true,
+      "sterile": false,
+      "unit_price_eur": 8.0,
+      "lead_time_days": 2,
+      "source": "synthetic:catalog-v1#offer-004"
+    },
+    {
+      "offer_id": "offer-005",
+      "supplier": "Synthetic Supplier E",
+      "product_name": "Demo powdered nitrile examination glove, medium",
+      "category": "examination_gloves",
+      "material": "nitrile",
+      "size": "M",
+      "powder_free": false,
+      "sterile": false,
+      "unit_price_eur": 7.5,
+      "lead_time_days": 1,
+      "source": "synthetic:catalog-v1#offer-005"
+    },
+    {
+      "offer_id": "offer-006",
+      "supplier": "Synthetic Supplier F",
+      "product_name": "Demo nitrile examination glove, medium, premium price",
+      "category": "examination_gloves",
+      "material": "nitrile",
+      "size": "M",
+      "powder_free": true,
+      "sterile": false,
+      "unit_price_eur": 14.0,
+      "lead_time_days": 1,
+      "source": "synthetic:catalog-v1#offer-006"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "request_id": "synthetic-interview-inspired-glove-comparison",
+  "required_gloves": 50000,
+  "required_sizes": ["M", "L"],
+  "material": "nitrile",
+  "required_standards": ["EN 455-1", "EN 455-2"],
+  "max_aql": 1.5
+}

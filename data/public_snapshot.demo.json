@@ -1,0 +1,77 @@
+{
+  "synthetic": false,
+  "synthetic_simulation": true,
+  "source_type": "curated_public_snapshot",
+  "source": {
+    "source_id": "fictional-demo",
+    "source_name": "Fictional demo suppliers",
+    "source_url": "https://example.test/catalog",
+    "observed_at": "2025-01-01",
+    "version": "2025-01-01-v1",
+    "observation_notes": "Fictional simulation only. All suppliers, quotes, and evidence are invented."
+  },
+  "disclaimer": "Fictional demo data, not real quotations or purchasing advice.",
+  "correspondence": [
+    {
+      "reference": "user-provided:demo-a",
+      "received_at": "2025-01-01",
+      "description": "Invented example quotation A.",
+      "verification_status": "user-provided_unverified"
+    },
+    {
+      "reference": "user-provided:demo-b",
+      "received_at": "2025-01-01",
+      "description": "Invented example quotation B.",
+      "verification_status": "user-provided_unverified",
+      "validity_days": 14
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "sample-offer-a",
+      "supplier": "Fictional Supplier A",
+      "product_name": "Fictional nitrile gloves, 100 per pack",
+      "claims": {
+        "sizes": {"value": ["M", "L"], "evidence": "https://example.test/a"},
+        "material": {"value": "nitrile", "evidence": "https://example.test/a"},
+        "latex_free": {"value": true, "evidence": "https://example.test/a"},
+        "powder_free": {"value": true, "evidence": "https://example.test/a"},
+        "medical_grade": {"value": true, "evidence": "https://example.test/a"},
+        "standards": {"value": ["EN 455-1", "EN 455-2"], "evidence": "https://example.test/a"},
+        "aql": {"value": 1.5, "evidence": "https://example.test/a"},
+        "gloves_per_pack": {"value": 100, "evidence": "https://example.test/a"},
+        "minimum_order_packs": {"value": 1, "evidence": "https://example.test/a"},
+        "price_per_pack_eur": {"value": 5, "evidence": "user-provided:demo-a"},
+        "bulk_discount_percent": {"value": 5, "evidence": "user-provided:demo-a"},
+        "available_packs_by_size": {"value": {"M": 50, "L": 70}, "evidence": "user-provided:demo-a"},
+        "tax_eur": {"value": 95, "evidence": "user-provided:demo-a"},
+        "shipping_eur": {"value": 0, "evidence": "user-provided:demo-a"},
+        "dispatch_working_days_by_size": {"value": {"M": 3, "L": 2}, "evidence": "user-provided:demo-a"},
+        "complete_delivery_working_days": {"value": 4, "evidence": "user-provided:demo-a"}
+      }
+    },
+    {
+      "offer_id": "sample-offer-b",
+      "supplier": "Fictional Supplier B",
+      "product_name": "Fictional nitrile gloves, 100 per pack",
+      "claims": {
+        "sizes": {"value": ["M", "L"], "evidence": "https://example.test/b"},
+        "material": {"value": "nitrile", "evidence": "https://example.test/b"},
+        "latex_free": {"value": true, "evidence": "https://example.test/b"},
+        "powder_free": {"value": true, "evidence": "https://example.test/b"},
+        "medical_grade": {"value": true, "evidence": "https://example.test/b"},
+        "standards": {"value": ["EN 455-1", "EN 455-2"], "evidence": "https://example.test/b"},
+        "aql": {"value": 1.5, "evidence": "https://example.test/b"},
+        "gloves_per_pack": {"value": 100, "evidence": ["https://example.test/b", "user-provided:demo-b"]},
+        "minimum_order_packs": {"value": 1, "evidence": "https://example.test/b"},
+        "gross_price_per_pack_eur": {"value": 7.14, "evidence": "user-provided:demo-b"},
+        "vat_rate_percent": {"value": 19, "evidence": "user-provided:demo-b"},
+        "quoted_net_subtotal_eur": {"value": 600, "evidence": "user-provided:demo-b"},
+        "tax_eur": {"value": 114, "evidence": "user-provided:demo-b"},
+        "shipping_eur": {"value": 0, "evidence": "user-provided:demo-b"},
+        "quoted_total_eur": {"value": 700, "evidence": "user-provided:demo-b"},
+        "available_packs_by_size": {"value": {"M": 45, "L": 65}, "evidence": "user-provided:demo-b"}
+      }
+    }
+  ]
+}

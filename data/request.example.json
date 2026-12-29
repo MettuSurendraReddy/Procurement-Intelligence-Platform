@@ -1,0 +1,9 @@
+{
+  "request_id": "example-request",
+  "category": "examination_gloves",
+  "material": "nitrile",
+  "size": "M",
+  "powder_free": true,
+  "sterile": false,
+  "max_unit_price_eur": 12.0
+}
